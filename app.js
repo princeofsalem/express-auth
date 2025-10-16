@@ -2,7 +2,7 @@ const express = require('express');
 const app = express();
 const cors = require('cors');
 
-const apiRoute = require('.src/routes/api');
+const apiRoute = require('./src/routes/api');
 const bodyParser = require('body-parser');
 
 const port = process.env.PORT || 3000;
